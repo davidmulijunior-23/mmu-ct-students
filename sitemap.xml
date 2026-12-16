@@ -1,0 +1,30 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://YOUR-WEBSITE-DOMAIN/index.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-WEBSITE-DOMAIN/about.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-WEBSITE-DOMAIN/members.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-WEBSITE-DOMAIN/skills.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-WEBSITE-DOMAIN/projects.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-WEBSITE-DOMAIN/contact.html</loc>
+    </url>
+
+</urlset>
